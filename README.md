@@ -18,6 +18,8 @@ cd learner
 python hello.py                 # 最初の接続。catalog から mc_constants.py ができる
 python build.py                 # 金のピラミッド（TRACE で1段ずつ）
 ```
+[<img src="./images/pyramid.png" width="320">](./images/pyramid.png)
+
 
 窓は開いたままで、`build.py` は何度でも走らせ直せます。建築コードが止まっても、例外で終わっても、窓は残ります。
 
@@ -53,6 +55,9 @@ Linux のクラウド VM で、Xvfb の仮想画面に開き、Python 3.13、Pyx
 - `out_of_bounds`（y の外、水平の外、`setBlocks` の一部が外なら何も置かない）、`unknown_block`、`invalid_property_value`、
   `work_limit_exceeded`、state 付きの `tnt` の読み書きが、本物と同じ reason と data の形で返る。
 - 窓を開いたまま、DEBUG の `setBlock` 200回が約25〜35ms、FAST の `setBlock` 1000回と `flush` が約25ms。窓は 30 FPS を保った。
+
+
+[<img src="./images/clock.png" width="320">](./images/clock.png)
 
 ## まだのこと
 
