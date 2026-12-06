@@ -1,6 +1,6 @@
 import param_mc_remote as param
-from param_mc_remote import BUILD_ORIGIN as ORIGIN
 from mc_remote.minecraft import Minecraft
+from param_mc_remote import BUILD_ORIGIN as ORIGIN
 
 mc = Minecraft.create(address=param.ADRS_MCR, port=param.PORT_MCR)
 mc.setBuildOrigin(ORIGIN.x, ORIGIN.y, ORIGIN.z)

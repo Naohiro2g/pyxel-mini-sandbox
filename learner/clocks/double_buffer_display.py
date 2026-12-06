@@ -4,9 +4,8 @@ Class BufferDisplay
 
 # Minecraft Java Edition 1.16.5+
 import param_mc_remote as param
-from param_mc_remote import block
-
-from font_5x7 import font_design, FONT_WIDTH, FONT_HEIGHT
+from font_5x7 import FONT_HEIGHT, FONT_WIDTH, font_design
+from mc_constants import block, world_info
 
 
 # display frame
@@ -26,7 +25,7 @@ class BufferDisplay():
 
     def __init__(self,
                  mc,
-                 anchor_position=(0, param.Y_SEA + 20, 0),
+                 anchor_position=(0, world_info.Y_SEA + 20, 0),
                  block_frame=BLOCK_FRAME,
                  num_of_letters=12):
         """

@@ -6,16 +6,16 @@ import datetime
 import math
 import time
 
+import param_mc_remote as param
 from mc_remote.minecraft import Minecraft
 from mc_remote.vec3 import Vec3
-import param_mc_remote as param
 from param_mc_remote import BUILD_ORIGIN as BO
-from param_mc_remote import block
 
+from mc_constants import block, world_info
 
 BLOCK_HOUR_HAND = block.IRON_BLOCK
 LENGTH_HOUR_HAND = 0.65
-#BLOCK_MINUTE_HAND = block.RED_WOOL
+# BLOCK_MINUTE_HAND = block.RED_WOOL
 BLOCK_MINUTE_HAND = block.GOLD_BLOCK
 LENGTH_MINUTE_HAND = 0.9
 BLOCK_SECOND_HAND = block.SEA_LANTERN
@@ -146,7 +146,10 @@ def updateTime(mc, clockCenter, radius, lastTime, time):
         drawSecondHand(mc, clockCenter, radius, time.second)
 
 
-def big_clock(mc, clockCenter=Vec3(0, 96, 0), radius=20):
+def big_clock(mc, clockCenter=None, radius=20):
+    if clockCenter is None:
+        clockCenter = Vec3(0, 96, 0)
+
     # clear area
     mc.setBlocks(clockCenter.x - radius, clockCenter.y - radius, clockCenter.z - 1,
                  clockCenter.x + radius, clockCenter.y + radius, clockCenter.z + 1, block.AIR)
@@ -169,7 +172,7 @@ def main():
     mc.setDimension("overworld")
     mc.setBuildOrigin(BO.x, BO.y, BO.z)
 
-    big_clock(mc, Vec3(0, 96, -45), radius=16)
+    big_clock(mc, Vec3(8, (world_info.Y_SEA + 16), 30), radius=20)
 
 
 if __name__ == "__main__":

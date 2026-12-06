@@ -222,8 +222,8 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 # mc_remote local environment and live catalog projection
-/param_mc_remote.py
-/mc_constants.py
-/mc_constants.pyi
-/mc_constants.manifest.json
-/.mc_constants.*
+param_mc_remote.py
+mc_constants.py
+mc_constants.pyi
+mc_constants.manifest.json
+uv.lock

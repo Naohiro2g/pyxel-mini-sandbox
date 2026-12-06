@@ -6,23 +6,15 @@
 import datetime
 import time
 
-from mc_remote.minecraft import Minecraft
-from mc_remote.minecraft import BuildMode
-
 import param_mc_remote as param
-from param_mc_remote import BUILD_ORIGIN as BO
-from param_mc_remote import block
-
 from double_buffer_display import BufferDisplay
+from mc_remote.minecraft import BuildMode, Minecraft
+from param_mc_remote import BUILD_ORIGIN as BO
 
-# from mcpi.minecraft import Minecraft
-# import param_MCJE1122 as param
-
-# from mcpi.minecraft import Minecraft
-# import param_MCPI as param
+from mc_constants import block, world_info
 
 X0 = -32
-Y0 =  param.Y_GROUND + 2
+Y0 = world_info.Y_SEA + 2
 Z0 = -32
 
 # Connect to minecraft and open a session as player with origin location
