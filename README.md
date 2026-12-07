@@ -16,16 +16,16 @@ uv run python -m mini_sandbox          # Python箱庭サーバーが127.0.0.1:25
 
 # 新しいターミナルを開き、建築コードを実行
 cd learner
-python hello.py                 # 最初の接続。catalog から mc_constants.py ができる
-python build.py                 # 金のピラミッド（TRACE で1段ずつ）
+uv run python hello.py                 # 最初の接続。catalog から mc_constants.py ができる
+uv run python build.py                 # 金のピラミッド（TRACE で1段ずつ）
 
 # さらに、新しいターミナルを開き、
 cd learner/clocks
-python digitalclock.py  # デジタル時計、日付つき
+uv run python digitalclock.py  # デジタル時計、日付つき
 
 # さらに、新しいターミナルを開き、
 cd learner/clocks
-python analogclock.py  # アナログ時計
+uv run python analogclock.py  # アナログ時計
 
 ```
 
