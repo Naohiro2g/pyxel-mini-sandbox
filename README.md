@@ -27,15 +27,15 @@ python digitalclock.py  # デジタル時計、日付つき
 cd learner/clocks
 python analogclock.py  # アナログ時計
 
-[<img src="./images/pyramid.png" width="320">](./images/pyramid.png)
+```
 
+[<img src="./images/pyramid.png" width="320">](./images/pyramid.png)
 
 窓は開いたままで、建築コードを動かしたり停止したりできる。エラーで止まっても問題なし。
 WireScopeを開いてペアリングもできる。
 
 操作：矢印キーかドラッグで回す、ホイールか Z／X でズームイン／アウト、R で北向きにリセット、1〜4 で北・東・南・西。
 Pyxelアプリ実行時に、`--spin 1.2` を付けると、展示用に回り続けます。
-```
 
 ```bash
 # ＊＊＊ 通常はやらなくて良い！！ ＊＊＊　uv の初期設定からやり直す場合
